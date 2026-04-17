@@ -1,0 +1,6 @@
+# Strict : tout ignorer par défaut, autoriser uniquement prospects/ + README
+*
+!.gitignore
+!README.md
+!prospects/
+!prospects/**
